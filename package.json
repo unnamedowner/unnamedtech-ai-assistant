@@ -1,0 +1,23 @@
+{
+  "name": "unnamed-support-bot",
+  "version": "1.0.0",
+  "description": "Discord support bot with Claude AI integration for UnnamedTech",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js",
+    "install": "npm install"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "@anthropic-ai/sdk": "^0.30.1",
+    "better-sqlite3": "^9.4.0",
+    "dotenv": "^16.4.1"
+  },
+  "author": "UnnamedTech",
+  "license": "MIT"
+}
